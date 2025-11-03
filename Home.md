@@ -15,8 +15,8 @@
 - [ ] Load RT plan files (RayStation)
 - [ ] 3DCRT
 - [ ] VMAT
-- [ ] 6MV model (WFF)
-- [ ] 6MV model (FFF)
+- [ ] TrueBeam 6MV model (WFF)
+- [ ] TrueBeam 6MV model (FFF)
 - [x] Load CT and structure set from file
 - [ ] Orientation: Head First Supine
 - [x] Apply density overrides
@@ -40,6 +40,7 @@
 - [ ] Cumulative vs. Differential kernel definition
 - [ ] Adaptive dose interpolation
 - [ ] Smarter handling of structure border voxels
+- [ ] Max energy 10 MeV
 - [ ] Varian HD120 MLC
 - [ ] Couch rotations
 - [ ] Feet first, prone, etc.
