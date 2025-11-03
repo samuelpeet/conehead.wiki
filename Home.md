@@ -1,7 +1,7 @@
 # TODO
 
 ## MVP
-- [x] Kernels calculated in EGSnrc (water, up to 6 MeV)
+- [x] Kernels calculated in EDKnrc (water, up to 6 MeV)
 - [x] Two-source model
 - [x] Fluence calculation
 - [x] TERMA calculation
@@ -32,6 +32,7 @@
 - [ ] Kernel tilting
 - [ ] Kernel hardening (precomputed kernels)
 - [ ] Material specific kernels (water, lung, bone)
+- [ ] Electron contamination
 - [ ] DDA for voxel tracing
 - [ ] Cumulative vs. Differential kernel definition
 - [ ] Adaptive dose interpolation
