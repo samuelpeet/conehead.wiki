@@ -1,6 +1,6 @@
 # TODO
 
-## MVP
+## Minimum Viable Product for first release
 - [x] Kernels calculated in EDKnrc (water, up to 6 MeV)
 - [x] Two-source model
 - [x] Fluence calculation
@@ -13,8 +13,8 @@
 - [x] CUDA functions for hot code
 - [x] Python bindings for CUDA functions
 - [ ] Load RT plan files (RayStation)
-- [ ] 3DCRT
-- [ ] VMAT
+- [ ] 3DCRT (Performance: < 5s per beam on RTX3080)
+- [ ] VMAT (Performance: < 3min per beam on RTX3080)
 - [ ] TrueBeam 6MV model (WFF)
 - [ ] TrueBeam 6MV model (FFF)
 - [x] Load CT and structure set from file
@@ -31,6 +31,7 @@
 - [ ] CUDA error handlers
 - [ ] CUDA profiling
 - [ ] Sphinx/Doxygen docs (readthedocs.io)
+
 
 ## Future Version Features
 - [ ] Kernel tilting
