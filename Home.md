@@ -18,6 +18,7 @@
 - [ ] TrueBeam 6MV model (WFF)
 - [ ] TrueBeam 6MV model (FFF)
 - [x] Load CT and structure set from file
+- [x] Load CT Number to Mass Density LUT
 - [ ] Orientation: Head First Supine
 - [x] Apply density overrides
 - [x] Mask calculation with External/Support structures
