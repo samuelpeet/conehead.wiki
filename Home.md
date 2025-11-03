@@ -10,6 +10,8 @@
 - [ ] Off-axis softening
 - [x] Ray-marching convolution
 - [x] No-tilt approximation
+- [x] CUDA functions for hot code
+- [x] Python bindings for CUDA functions
 - [ ] Load RT plan from file
 - [ ] 3DCRT
 - [ ] VMAT
@@ -25,7 +27,7 @@
 - [ ] Write dose to RT dose file
 - [ ] Robust logging
 - [ ] Good unit test coverage
-- [ ] CUDA error handler
+- [ ] CUDA error handlers
 - [ ] CUDA profiling
 - [ ] Sphinx/Doxygen docs (readthedocs.io)
 
