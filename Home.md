@@ -3,6 +3,9 @@
 ## MVP
 - [x] Kernels calculated in EGSnrc (water, up to 6 MeV)
 - [x] Two-source model
+- [x] Fluence calculation
+- [x] TERMA calculation
+- [x] Voxel blocking (Jaws, MLC)
 - [x] Varian Millennium 120 MLC
 - [ ] Off-axis softening
 - [x] Ray-marching convolution
