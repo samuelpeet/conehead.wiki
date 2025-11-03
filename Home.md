@@ -16,6 +16,7 @@
 - [ ] 6MV model (WFF)
 - [ ] 6MV model (FFF)
 - [x] Load CT and structure set from file
+- [ ] Orientation: Head First Supine
 - [x] Apply density overrides
 - [x] Mask calculation with External/Support structures
 - [ ] TERMA calculation masking
@@ -39,6 +40,7 @@
 - [ ] Smarter handling of structure border voxels
 - [ ] Varian HD120 MLC
 - [ ] Couch rotations
+- [ ] Feet first, prone, etc.
 - [ ] Model optimisation helpers
 - [ ] Radixact
 - [ ] Elekta
