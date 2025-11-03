@@ -1,0 +1,41 @@
+# TODO
+
+## MVP
+- [x] Kernels calculated in EGSnrc (water, up to 6 MeV)
+- [x] Two-source model
+- [x] Varian Millennium 120 MLC
+- [ ] Off-axis softening
+- [x] Ray-marching convolution
+- [x] No-tilt approximation
+- [ ] Load RT plan from file
+- [ ] 3DCRT
+- [ ] VMAT
+- [ ] 6MV model (WFF)
+- [ ] 6MV model (FFF)
+- [x] Load CT and structure set from file
+- [x] Apply density overrides
+- [x] Mask calculation with External/Support structures
+- [ ] TERMA calculation masking
+- [ ] Clean overall control (module level)
+- [ ] Command line runner
+- [ ] Write dose to RT dose file
+- [ ] Robust logging
+- [ ] Good unit test coverage
+- [ ] CUDA error handler
+- [ ] CUDA profiling
+- [ ] Sphinx/Doxygen docs (readthedocs.io)
+
+## Future Version Features
+- [ ] Kernel tilting
+- [ ] Kernel hardening (precomputed kernels)
+- [ ] Material specific kernels (water, lung, bone)
+- [ ] DDA for voxel tracing
+- [ ] Cumulative vs. Differential kernel definition
+- [ ] Adaptive dose interpolation
+- [ ] Smarter handling of structure border voxels
+- [ ] Varian HD120 MLC
+- [ ] Couch rotations
+- [ ] Model optimisation helpers
+- [ ] Radixact
+- [ ] Elekta
+- [ ] Varian Halcyon
