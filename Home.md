@@ -12,7 +12,7 @@
 - [x] No-tilt approximation
 - [x] CUDA functions for hot code
 - [x] Python bindings for CUDA functions
-- [ ] Load RT plan from file
+- [ ] Load RT plan files (RayStation)
 - [ ] 3DCRT
 - [ ] VMAT
 - [ ] 6MV model (WFF)
@@ -43,6 +43,7 @@
 - [ ] Varian HD120 MLC
 - [ ] Couch rotations
 - [ ] Feet first, prone, etc.
+- [ ] Load RT plan files (Eclipse/Monaco/Precision/etc.)
 - [ ] Model optimisation helpers
 - [ ] Radixact
 - [ ] Elekta
