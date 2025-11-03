@@ -22,12 +22,12 @@
 - [ ] Orientation: Head First Supine
 - [x] Apply density overrides
 - [x] Mask calculation with External/Support structures
-- [ ] TERMA calculation masking
+- [x] TERMA calculation masking
 - [ ] Clean overall control (module level)
 - [ ] Command line runner
 - [ ] Write dose to RT dose file
 - [ ] Robust logging
-- [ ] Good unit test coverage
+- [ ] Decent unit test coverage
 - [ ] CUDA error handlers
 - [ ] CUDA profiling
 - [ ] Sphinx/Doxygen docs (readthedocs.io)
