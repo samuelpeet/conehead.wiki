@@ -15,6 +15,7 @@
 - [ ] Load RT plan files (RayStation)
 - [ ] 3DCRT (Performance: < 5s per beam on RTX3080)
 - [ ] VMAT (Performance: < 3min per beam on RTX3080)
+- [ ] Varian Enhanced Dynamic Wedge
 - [ ] TrueBeam 6MV model (WFF)
 - [ ] TrueBeam 6MV model (FFF)
 - [x] Load CT and structure set from file
