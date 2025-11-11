@@ -26,7 +26,7 @@
 - [x] TERMA calculation masking
 - [ ] Clean overall control (module level)
 - [ ] Command line runner
-- [ ] Write dose to RT dose file
+- [x] Write dose to RT dose file
 - [ ] Robust logging
 - [ ] Decent unit test coverage
 - [ ] CUDA error handlers
