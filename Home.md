@@ -13,7 +13,7 @@
 - [x] CUDA functions for hot code
 - [x] Python bindings for CUDA functions
 - [x] Load RT plan files (RayStation)
-- [x] 3DCRT (Performance: < 5s per beam on RTX3080)
+- [ ] 3DCRT (Performance: < 5s per beam on RTX3080)
 - [ ] VMAT (Performance: < 3min per beam on RTX3080)
 - [ ] Varian Enhanced Dynamic Wedge
 - [ ] TrueBeam 6MV model (WFF)
