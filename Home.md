@@ -7,7 +7,7 @@
 - [x] TERMA calculation
 - [x] Voxel blocking (Jaws, MLC)
 - [x] Varian Millennium 120 MLC
-- [ ] Off-axis softening
+- [x] Off-axis softening
 - [x] Ray-marching convolution
 - [x] No-tilt approximation
 - [x] CUDA functions for hot code
